@@ -3,7 +3,7 @@
     "description": "Example apply TDD step by step",
     "type": "project",
     "require-dev": {
-        "phpunit/phpunit": "^8.4"
+        "phpunit/phpunit": "^12.5"
     },
     "license": "MIT",
     "authors": [
